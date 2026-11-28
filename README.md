@@ -34,7 +34,3 @@ Desenvolvedora de Software em transição e evolução contínua, com foco na co
 ### 📫 Como me encontrar
 
 - **GitHub:** [://github.com](https://://github.com)
-<!-- Se quiser adicionar seu LinkedIn ou e-mail, basta descomentar e preencher as linhas abaixo:
-- **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
-- **E-mail:** seuemail@exemplo.com
--->
